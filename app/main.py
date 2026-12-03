@@ -18,4 +18,4 @@ app.include_router(items.router)
 
 @app.get("/health")
 def health():
-    return {"status": "deu certoooooooooooooooooooooooooooooooooooo!!!"}
+    return {"status": "ok"}
